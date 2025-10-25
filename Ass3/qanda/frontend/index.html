@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title>RipOff :D</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <!-- You can add your styles and scripts here -->
+    <link rel="stylesheet" type="text/css" media="screen" href="styles/global.css" />
+</head>
+<body>
+    <!-- This is an example app structure, you can modify this as much as you choose --> 
+    <header>
+    </header>
+    <main role="main" id="main" class="row justify-center">
+        <form role="form" id="login-form" class="login-form column">
+            <div class="form-header row justify-center align-center">Login</div>
+            <div class="form-body column justify-center">
+                <input class="form-input" id="email-input" type="email" placeholder="Email"/>
+                <input class="form-input" id="password-input" type="password" placeholder="Password"/>
+                <button class="form-input form-button" id="login-submission" type="button">
+                    Login
+                </button>
+                <button class="form-input form-button" id="form-to-register" type="button">
+                    or Register instead
+                </button>
+            </div>
+        </form>
+        <form role="form" id="registration-form" class="hidden login-form column">
+            <div class="form-header row justify-center align-center">Register</div>
+            <div class="form-body column justify-center">
+                <input class="form-input" id="email-register" type="email" placeholder="Email"/>
+                <input class="form-input" id="name-register" type="text" placeholder="Name"/>
+                <input class="form-input" id="password-register-one" type="password" placeholder="Password"/>
+                <input class="form-input" id="password-register-two" type="password" placeholder="Confirm Password"/>
+                <button class="form-input form-button" id="register-submission" type="button">
+                    Register 
+                </button>
+                <button class="form-input form-button" id="form-to-login" type="button">
+                    or Login instead
+                </button>
+            </div>
+        </form>
+        <div id="logged-in" class="hidden logged-in column">
+            <div id="header-bar" class="header-bar row justify-right">
+                <button class="header-bar-logo" id="logo" type="button">
+                    RipOff - Qanda
+                </button>
+                <button class="header-bar-button" id="self-profile-button" type="button">
+                    Profile
+                </button>
+                <button class="header-bar-button" id="create-thread-button" type="button">
+                    Create
+                </button>
+                <button class="header-bar-button" id="logout" type="button">
+                    Logout
+                </button>
+            </div>
+            <div id="dash-board" class="row">
+                <div class="column no-gap">
+                    <div id="thread-list" class="column no-gap">
+                    </div>
+                    <button id="thread-list-button" class="thread-listing thread-button" type="button">
+                        More
+                    </button>
+                </div>
+            </div>
+            <div id="create-thread-page" class="hidden row justify-center">
+                <form role="form" id="create-thread-form" class="column thread-page">
+                    <input class="form-input" id="create-thread-title" type="text" placeholder="Title"/>
+                    <textarea class="form-input" id="create-thread-content" placeholder="Content"></textarea>
+                    <div class="row align-center justify-center">
+                        <label for="create-thread-private">Is Private?</label>
+                        <input class="form-checkbox" id="create-thread-private" type="checkbox"/>
+                    </div>
+                    <button class="form-input form-button" id="create-thread-submit" type="button">
+                        Create!
+                    </button>
+                </form>
+            </div>
+            <div id="individual-thread-page" class="hidden row justify-center">
+                <div id="individual-thread-page-contents" class="thread-page column">
+                    <div id="thread-interactions" class="row justify-center align-center row-to-column">
+                    </div>
+                    <div class="row justify-center">
+                        <h3 id="thread-title"></h3>
+                    </div>
+                    <p class="thread-margin" id="thread-content"></p>
+                    <p class="thread-margin" id="thread-likes"></p>
+                    <div id="thread-comments" class="column thread-margin">
+                    </div>
+                    <form role="form" id="create-comment" class="column thread-margin">
+                        <textarea class="form-input" id="create-comment-content" placeholder="Comment"></textarea>
+                        <button class="form-input form-button" id="create-comment-submit" type="button">
+                            Comment
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </main>
+    <footer>
+    </footer>
+    <script type="module" src="src/main.js"></script>
+</body>
+</html>

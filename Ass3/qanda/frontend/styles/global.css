@@ -1,0 +1,290 @@
+/* base styles, feel free to edit */
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  font-family: Arial;
+}
+
+textarea, input {
+  font-family: inherit;
+  font-size: inherit;
+}
+
+textarea {
+  padding-top: 10px;
+  padding-bottom: 11px;
+  width: auto;
+}
+
+/* HUE chosen for project: #9400ff */
+
+.column {
+  display: flex;
+  flex-direction: column;
+  row-gap: 10px;
+}
+
+.row {
+  display: flex;
+  flex-direction: row;
+  column-gap: 10px;
+}
+
+@media (max-width: 500px) {
+  .row-to-column {
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 800px) {
+  .reverse-row-to-column {
+    flex-direction: column-reverse;
+    row-gap: 20px;
+  }
+}
+
+.no-gap {
+  row-gap: 0;
+  column-gap: 0;
+}
+
+.justify-center {
+  justify-content: center;
+}
+
+.justify-right {
+  justify-content: right;
+}
+
+.align-center {
+  align-items: center;
+}
+
+.login-form {
+  width: 500px;
+  height: auto;
+  margin: 50px;
+  justify-self: center;
+  border-radius: 10px;
+  background-color: #f4e6ff;
+}
+
+.form-header {
+  height: 35px;
+  color: white;
+  border-radius: 10px 10px 0 0;
+  background-color: #3b0066;
+}
+
+.form-body {
+  margin: 30px;
+  margin-top: 20px;
+}
+
+.form-input {
+  height: 40px;
+  border: 1px solid #3b0066;
+  border-radius: 6px;
+  padding-left: 8px;
+  box-sizing: border-box;
+}
+
+.form-button {
+  padding-left: 0px;
+  background-color: #3b0066;
+  color: white;
+  font-size: inherit;
+}
+
+.form-checkbox {
+  height: 40px;
+  width: 40px;
+}
+
+.hidden {
+  display: none;
+}
+
+.modal-background {
+  height: 100%;
+  width: 100%;
+  z-index: 9;
+  position: fixed;
+  backdrop-filter: blur(4px);
+}
+
+.alert {
+  position:fixed;
+  z-index: 10;
+  width: auto;
+  height: auto;
+  min-width: 400px;
+  max-width: 750px;
+  text-wrap: wrap;
+  margin-top: 100px;
+}
+
+.alert-header {
+  font-size: 1.5rem;
+  border: 1px solid black;
+  border-bottom: 0px;
+  border-radius: 10px 10px 0 0;
+  height: auto;
+  width: auto;
+  background-color: #3b0066;
+  color: white;
+  padding: 20px;
+}
+
+.alert-body {
+  font-size: 1.2rem;
+  border: 1px solid black;
+  border-top: 0px;
+  border-radius: 0 0 10px 10px;
+  height: auto;
+  width: auto;
+  background-color: #3b0066;
+  color: white;
+  padding: 20px;
+}
+
+.standard-button {
+  margin-top: 10px;
+  padding: 10px 30px;
+  background-color: #3b0066;
+  height: auto;
+  width: auto;
+  font-size: 1.2rem;
+  color: white;
+  border: 1px solid white;
+  border-radius: 6px;
+  flex-grow: 0;
+  flex-shrink: 0;
+}
+
+.small-button {
+  margin-top: 7px;
+  padding: 7px 20px;
+  background-color: #3b0066;
+  height: auto;
+  width: auto;
+  max-width: 85px;
+  font-size: 0.8rem;
+  color: white;
+  border: 1px solid white;
+  border-radius: 4px;
+  flex-grow: 0;
+  flex-shrink: 0;
+}
+
+.logged-in {
+  width: 100%;
+}
+
+.header-bar {
+  width: auto;
+  background-color: #3b0066;
+  align-items: center;
+  padding: 10px;
+}
+
+.header-bar-logo {
+  font-size: 1.5rem;
+  color: white;
+  background-color: inherit;
+  font-weight: bold;
+  margin-right: auto;
+  padding: 5px;
+  border: none;
+}
+
+.header-bar-button {
+  font-size: 1.2rem;
+  color: white;
+  border: 0;
+  background-color: inherit;
+  padding: 10px;
+  border-radius: 30px;
+}
+
+.header-bar-button:hover {
+  background-color: #6800b3;
+}
+
+.thread-page {
+  width: 100%;
+  max-width: 800px;
+  padding-top: 30px;
+}
+
+.thread-listing {
+  width: 385px;
+  max-height: 90px;
+  height: auto;
+  background-color: #f4e6ff;
+  color: #3b0066;
+  padding: 5px;
+  padding-left: 10px;
+}
+
+.thread-listing:hover {
+  background-color: #3b0066;
+  color: white;
+}
+
+.thread-button {
+  width: 400px;
+  height: 60px;
+  border: none;
+  border-top: 1px solid white;
+  font-size: 1.2rem;
+}
+
+.thread-margin {
+  margin-left: 20px;
+  margin-right: 20px;
+}
+
+.comment-container {
+  width: auto;
+  max-width: inherit;
+  height: auto;
+}
+
+.comment-indent {
+  width: 20px;
+  border-left: 1px solid #3b0066;
+  height: auto;
+  flex-grow: 0;
+  flex-shrink: 0;
+}
+
+.comment-pic {
+  width: 20px;
+  height: 20px;
+}
+
+.comment-name {
+  font-size: 1.1rem;
+  font-weight: bold;
+}
+
+.comment-sub-info {
+  color: #3d3d3d;
+  font-size: 0.8rem;
+}
+
+.comment-body {
+  text-wrap: wrap;
+}
+
+.profile-header {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.profile-pic {
+  width: 50px;
+  height: 50px;
+}
